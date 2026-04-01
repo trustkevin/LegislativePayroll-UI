@@ -4,240 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Salary Table — Legislative Payroll</title>
-    <style>
-       /* ===== RESET ===== */
-*, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html, body {
-    height: 100%;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 15px;
-    background-color: #f4f6f4;
-    color: #1a1a1a;
-}
-
-/* ===== TOP NAV ===== */
-.nav-header {
-    width: 100%;
-    background: #2e7d32;
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 40px;
-    height: 60px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 100;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-}
-
-.nav-header h3 {
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: #fff;
-    white-space: nowrap;
-}
-
-.nav-header nav ul {
-    list-style: none;
-    display: flex;
-    gap: 4px;
-}
-
-.nav-header nav ul li a {
-    display: block;
-    padding: 8px 18px;
-    color: rgba(255,255,255,0.8);
-    text-decoration: none;
-    border-radius: 6px;
-    font-size: 0.92rem;
-    font-weight: 500;
-    transition: background 0.2s ease;
-}
-
-.nav-header nav ul li a:hover {
-    background: rgba(255,255,255,0.15);
-    color: #fff;
-}
-
-.nav-header nav ul li a.active {
-    background: #fff;
-    color: #3a3a3a;
-    font-weight: 700;
-}
-
-/* ===== MAIN ===== */
-main {
-    margin-top: 60px;
-    padding: 36px 40px;
-    min-height: calc(100vh - 60px);
-    background-color: #f4f6f4;
-}
-
-.content {
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-/* ===== HEADINGS ===== */
-h2 {
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: #1b5e20;
-    padding-bottom: 10px;
-    border-bottom: 3px solid #a5d6a7;
-    margin-bottom: 0;
-}
-
-/* ===== PAGE HEADER ===== */
-.page-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-
-/* ===== BACK LINK ===== */
-.back-link {
-    display: inline-block;
-    margin-bottom: 16px;
-    color: #2e7d32;
-    text-decoration: none;
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.back-link:hover {
-    color: #1b5e20;
-    text-decoration: underline;
-}
-
-/* ===== RECORD COUNT ===== */
-.record-count {
-    color: #555;
-    font-size: 0.9rem;
-    margin-bottom: 12px;
-}
-
-/* ===== BUTTONS ===== */
-.btn {
-    padding: 9px 20px;
-    border: none;
-    border-radius: 6px;
-    font-size: 0.9rem;
-    font-weight: 600;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
-    transition: background 0.2s ease;
-}
-
-.btn-primary {
-    background-color: #2e7d32;
-    color: #fff;
-}
-
-.btn-primary:hover {
-    background-color: #1b5e20;
-}
-
-.btn-secondary {
-    background-color: #dde3dd;
-    color: #555;
-}
-
-.btn-secondary:hover {
-    background-color: #c8d0c8;
-}
-
-.btn-danger {
-    background-color: transparent;
-    color: #c62828;
-    border: 1px solid #c62828;
-}
-
-.btn-danger:hover {
-    background-color: #c62828;
-    color: #fff;
-}
-
-.btn-sm {
-    padding: 6px 14px;
-    font-size: 0.82rem;
-}
-
-/* ===== TABLE ===== */
-.table-wrapper {
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: #fff;
-}
-
-thead {
-    background: #2e7d32;
-    color: #fff;
-}
-
-thead th {
-    padding: 13px 16px;
-    text-align: left;
-    font-size: 0.88rem;
-    font-weight: 600;
-    white-space: nowrap;
-}
-
-tbody tr {
-    border-bottom: 1px solid #dde3dd;
-    transition: background 0.2s ease;
-}
-
-tbody tr:last-child {
-    border-bottom: none;
-}
-
-tbody tr:hover {
-    background-color: #e8f5e9;
-}
-
-tbody td {
-    padding: 12px 16px;
-    font-size: 0.9rem;
-    color: #2a2a2a;
-    vertical-align: middle;
-}
-
-/* ===== BADGES ===== */
-.badge {
-    padding: 4px 10px;
-    border-radius: 20px;
-    font-size: 0.78rem;
-    font-weight: 600;
-    display: inline-block;
-}
-
-.badge-yes {
-    background: #e8f5e9;
-    color: #1b5e20;
-}
-
-.badge-no {
-    background: #fafafa;
-    color: #999;
-    border: 1px solid #ddd;
-}
-    </style>
+    <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
@@ -255,25 +22,37 @@ tbody td {
 
     <main>
         <div class="content">
+
             <a href="segments.html" class="back-link">← Back to Segments</a>
+
             <div class="page-header">
                 <h2>Legislative Aides — Salary Table</h2>
                 <a href="salary-table-form.html" class="btn btn-primary">+ Add Entry</a>
             </div>
+
             <p class="record-count">3 entr(ies) found</p>
+
             <div class="table-wrapper">
                 <table>
                     <thead>
                         <tr>
-                            <th>Scale</th><th>Code</th><th>Description</th>
-                            <th>Fixed Amount</th><th>% of Basic</th>
-                            <th>Amount Payable</th><th>Common</th><th>Actions</th>
+                            <th>Scale</th>
+                            <th>Code</th>
+                            <th>Description</th>
+                            <th>Fixed Amount</th>
+                            <th>% of Basic</th>
+                            <th>Amount Payable</th>
+                            <th>Common</th>
+                            <th>Actions</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>01.01</td><td>001</td><td>Consolidated Salary</td>
-                            <td>₦50,000.00</td><td>20%</td>
+                            <td>01.01</td>
+                            <td>001</td>
+                            <td>Consolidated Salary</td>
+                            <td>₦50,000.00</td>
+                            <td>20%</td>
                             <td><strong>₦60,000.00</strong></td>
                             <td><span class="badge badge-yes">Yes</span></td>
                             <td>
@@ -282,8 +61,11 @@ tbody td {
                             </td>
                         </tr>
                         <tr>
-                            <td>01.02</td><td>002</td><td>Housing</td>
-                            <td>₦30,000.00</td><td>10%</td>
+                            <td>01.02</td>
+                            <td>002</td>
+                            <td>Housing</td>
+                            <td>₦30,000.00</td>
+                            <td>10%</td>
                             <td><strong>₦33,000.00</strong></td>
                             <td><span class="badge badge-yes">Yes</span></td>
                             <td>
@@ -292,8 +74,11 @@ tbody td {
                             </td>
                         </tr>
                         <tr>
-                            <td>—</td><td>005</td><td>Utility</td>
-                            <td>₦10,000.00</td><td>0%</td>
+                            <td>—</td>
+                            <td>005</td>
+                            <td>Utility</td>
+                            <td>₦10,000.00</td>
+                            <td>0%</td>
                             <td><strong>₦10,000.00</strong></td>
                             <td><span class="badge badge-no">No</span></td>
                             <td>
@@ -304,6 +89,7 @@ tbody td {
                     </tbody>
                 </table>
             </div>
+
         </div>
     </main>
 
